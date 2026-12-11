@@ -107,15 +107,15 @@ def decrypt(decrypter_msg,decrypter_key,decrypter_table):
 
 def salt_func(msg):
     # coming soon
-    salt_str = ""
-    result = ""
-    salt_len = secrets.randbelow(len(msg))
-    for times in range(salt_len):
-        salt_str += secrets.choice(shuffled_table)
-    result = msg + "~" + salt_str
-    if debug_mode:
-        print(F"[DEBUG] salt len: {salt_len}")
-        print(f"[DEBUG] salted result: {result}")
+    # salt_str = ""
+    # result = ""
+    # salt_len = secrets.randbelow(len(msg))
+    # for times in range(salt_len):
+    #     salt_str += secrets.choice(shuffled_table)
+    # result = msg + "~" + salt_str
+    # if debug_mode:
+    #     print(F"[DEBUG] salt len: {salt_len}")
+    #     print(f"[DEBUG] salted result: {result}")
     # return result
     return msg
 
