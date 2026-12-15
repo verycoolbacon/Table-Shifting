@@ -7,10 +7,7 @@ import string
 from sys import exit
 
 # tables and lists
-character_table = list(string.ascii_letters + string.digits + " .,:;!@#$%^&*()_+?=-/|\\ ")
-# shuffing table
-secrets.SystemRandom().shuffle(character_table)
-shuffled_table = "".join(character_table)
+character_table = list(string.ascii_letters + string.digits + " .,:;!@#$%^&*()_+?=-/|\\")
 
 # functions
 def debug_mode_check(msg):
@@ -25,6 +22,10 @@ def debug_mode_check(msg):
 
 def encrypt(msg):
     # variables
+    global shuffled_table
+    # shuffing table
+    secrets.SystemRandom().shuffle(character_table)
+    shuffled_table = "".join(character_table)
     global encrypter_input
     global encrypter_OG_pos
     global encrypter_shift_key
@@ -192,5 +193,5 @@ while continue_var == True:
     elif mode_choice.upper() == "Q":
         exit()
     else:
-        print("\nPlease enter E/D/Q")
+        print("\nPlease enter Q/E/D")
         continue
