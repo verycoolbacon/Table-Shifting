@@ -21,11 +21,11 @@ def debug_mode_check(msg):
         return msg
 
 def encrypt(msg):
-    # variables
-    global shuffled_table
     # shuffing table
+    global shuffled_table
     secrets.SystemRandom().shuffle(character_table)
     shuffled_table = "".join(character_table)
+    # variables
     global encrypter_input
     global encrypter_OG_pos
     global encrypter_shift_key
