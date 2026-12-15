@@ -102,7 +102,7 @@ def decrypt(decrypter_msg,decrypter_key,decrypter_table):
     if debug_mode:
         print(f"[DEBUG] decrypt msg pos: {decrypter_msg_pos}")
         print(f"[DEBUG] decrypt formatted key: {decrypter_formatted_key}")
-        print(f"[DEUBG] decrypt OG pos: {decrypter_OG_pos}")
+        print(f"[DEBUG] decrypt OG pos: {decrypter_OG_pos}")
         print(f"[DEBUG] decrypt OG msg: {decrypter_OG_msg}")
     return True,decrypter_OG_msg
 
